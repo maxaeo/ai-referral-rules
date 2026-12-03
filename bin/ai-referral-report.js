@@ -40,7 +40,7 @@ const GUESS = {
 const PRESETS = {
   // GA4 探索 / 报告导出（英文或中文界面）：会话来源 / 媒介 × 着陆页 × 月份，按会话数汇总
   ga4: {
-    referer: ['Session source', '会话来源', 'Source', '来源', 'Session source / medium', '会话来源/媒介'],
+    referer: ['Session source', '会话来源', 'Source', '来源', 'Session source / medium', '会话来源/媒介', '带来会话的来源/媒介', 'Session source/medium'],
     utmSource: ['Session source', '会话来源', 'Source', '来源'],
     utmMedium: ['Session medium', '会话媒介', 'Medium', '媒介'],
     page: ['Landing page + query string', 'Landing page', '着陆页 + 查询字符串', '着陆页'],
@@ -114,7 +114,7 @@ async function* readRows(file, format, mapSpec) {
   const ext = extname(file.replace(/\.gz$/i, '')).toLowerCase();
   const fmt = format || ({ '.jsonl': 'jsonl', '.ndjson': 'jsonl', '.tsv': 'tsv', '.csv': 'csv', '.txt': 'csv' }[ext] || 'nginx');
   const rl = createInterface({ input: openText(file, fmt), crlfDelay: Infinity });
-  const period = periodOf(file);
+  let period = periodOf(file), start = '';
   let header, map;
   for await (let line of rl) {
     if (!line.trim()) continue;
@@ -132,6 +132,13 @@ async function* readRows(file, format, mapSpec) {
     let obj;
     if (fmt === 'jsonl') obj = JSON.parse(line);
     else {
+      // GA4 下载的 CSV 开头有 # 注释，统计期写在「# 开始日期：20261119」「# 结束日期：20261202」里
+      if (!header && /^\s*#/.test(line.replace(/^﻿/, ''))) {
+        const d = line.match(/(开始日期|Start date|结束日期|End date)\s*[：:]\s*(\d{8})/i);
+        if (d && /开始|start/i.test(d[1])) start = d[2];
+        else if (d && start) period = periodOf(`${start}-${d[2]}`);
+        continue;
+      }
       const cells = splitCsv(line.replace(/^﻿/, ''), fmt === 'tsv' ? '\t' : ',');
       if (!header) { header = cells; continue; }
       obj = Object.fromEntries(header.map((h, i) => [h, cells[i]]));
@@ -141,6 +148,13 @@ async function* readRows(file, format, mapSpec) {
     if ([g('referer'), g('url'), g('page')].some(v => TOTAL_ROW.test(String(v ?? '').trim()))) continue;
     const url = g('url') || '';
     let referer = String(g('referer') || '').trim(), pool = false, fromPool = false;
+    // GA4「来源 / 媒介」合在一列：拆开；(direct) / (not set) 等于没有
+    let utmSourceV = map.utmSource ? String(g('utmSource') || '') : undefined, utmMediumV = map.utmMedium ? String(g('utmMedium') || '') : undefined;
+    if (opt.preset === 'ga4' && /媒介|medium/i.test(map.referer || '')) {
+      const [src, med = ''] = referer.split(/\s*\/\s*(?=[^/]*$)/);
+      referer = src; utmSourceV = src; utmMediumV = med;
+    }
+    if (opt.preset === 'ga4' && /^\((direct|not set|none)\)$/i.test(referer)) referer = '';
     if (opt.preset === 'baidu') {
       if (map.referer) {
         // 「自定义来源」= 带 utm 参数的访问，免费版不拆；先记成待拆，入口页面里带 utm 的落地页再把它拆开
@@ -154,8 +168,8 @@ async function* readRows(file, format, mapSpec) {
     yield {
       pool, fromPool, period: g('time') ? '' : period,
       ua: g('ua') || '', referer, url,
-      utmSource: map.utmSource ? String(g('utmSource') || '') : undefined,
-      utmMedium: map.utmMedium ? String(g('utmMedium') || '') : undefined,
+      utmSource: utmSourceV,
+      utmMedium: utmMediumV,
       bot: map.bot ? g('bot') : undefined,
       page: g('page') || pathOf(url), time: normTime(g('time')), device: normDevice(g('device')),
       count: map.count ? Number(String(g('count')).replace(/,/g, '')) || 0 : 1, aggregated: !!map.count,

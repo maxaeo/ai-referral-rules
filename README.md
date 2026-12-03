@@ -36,7 +36,7 @@ node bin/ai-referral-report.js --in access.log --self example.com --out out/
 | 前端打点导出（csv / jsonl） | 列名自动猜（ua / referer / url / time / did / is_bot …），猜不中用 `--map` 指定 |
 | nginx / Apache 访问日志 | combined 格式；自动去掉静态资源、非 GET、Next.js 站内预取 `_rsc=`；设备 = IP + UA；额外统计 AI 现场抓取和爬虫 |
 | 阿里云 / 腾讯云 CDN 离线日志 | 控制台按小时下载的 `.gz` 直接给，不用解压；格式按两家官方文档的字段顺序解析，和 nginx 日志一样出报告 |
-| GA4 导出 | 会话来源 / 媒介 × 着陆页 × 年月 × 会话数，中英文界面列名都认（`--preset ga4`） |
+| GA4 导出 | 报告页「流量获取」主维度选来源 / 媒介 →「共享此报告 → 下载 CSV」的原样文件，或探索里导的会话来源 / 媒介 × 着陆页 × 年月 × 会话数，中英文界面都认（`--preset ga4`）。GA4 自己会把一部分 chatgpt.com 的媒介改成 organic、归到自然搜索，这里按来源认回 AI |
 | 百度统计导出 | 「来源分析 → 全部来源（切到来源网站）」和「访问分析 → 入口页面」两份 CSV 一起给（`--preset baidu`），文件名保持下载时的原名。GBK 编码、总计行自动处理；ChatGPT 这类只带 `utm_source` 的访问在百度统计里统一记在「自定义来源」，靠入口页面网址里的参数拆出来 |
 | 其他统计导出 | 用 `--map referer=列,page=列,count=列,time=列` 指定 |
 

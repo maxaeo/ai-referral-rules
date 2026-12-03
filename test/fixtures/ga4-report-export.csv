@@ -1,0 +1,18 @@
+# ----------------------------------------
+# 流量获取情况: 带来会话的来源/媒介
+# 账号：example
+# 媒体资源：EXAMPLE
+# ----------------------------------------
+# 
+# 所有用户
+# 开始日期：20261101
+# 结束日期：20261130
+带来会话的来源/媒介,会话数,感兴趣的会话数
+(direct) / (none),500,200
+google / organic,120,90
+chatgpt.com / ai-assistant,13,10
+chatgpt.com / organic,2,1
+openai / (not set),1,0
+doubao.com / referral,4,3
+news.example.org / referral,7,2
+(not set),3,0

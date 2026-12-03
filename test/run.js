@@ -56,6 +56,12 @@ ok(b && b.pv['搜索'] === 22 && b.searchByEngine['百度'] === 12 && b.searchBy
 ok(b && b.pv['其他引荐'] === 6 && b.utmPool.total === 20 && b.utmPool.splitByLandingPage === 19 && b.utmPool.left === 1, '百度统计 自定义来源拆分与剩余');
 ok(r.rowsInScope === 10, `百度统计 跳过总计行和不带 utm 的入口页，实际 ${r.rowsInScope}`);
 
+// GA4 报告页「共享此报告 → 下载 CSV」原样文件：开头 # 注释里带统计期，来源 / 媒介合在一列
+r = report('--in', F('ga4-report-export.csv'), '--preset', 'ga4');
+const g4 = r.months['2026-11'];
+ok(g4 && g4.pv['AI来访'] === 20 && g4.aiByPlatform.ChatGPT === 16 && g4.aiByPlatform['豆包'] === 4, 'GA4 报告导出 AI（chatgpt.com 被 GA4 改成 organic 的、只有 openai 的也认）');
+ok(g4 && g4.pv['直接访问'] === 503 && g4.pv['搜索'] === 120 && g4.pv['其他引荐'] === 7, 'GA4 报告导出 直接 / 搜索 / 引荐（(not set) 算直接）');
+
 // 前端打点 + 线索关联：同设备同天、线索时间前最后一次访问
 r = report('--in', F('visits.jsonl'), '--self', 'example.com', '--host', 'example.com,www.example.com', '--leads', F('leads.csv'));
 const m = r.months['2026-11'];
