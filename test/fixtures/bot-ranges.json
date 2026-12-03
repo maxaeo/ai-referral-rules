@@ -1,0 +1,1 @@
+{"note":"测试用固定 IP 段（真实的在 rules/bot-ranges.json，会随官方更新变）","sources":[{"kw":["gptbot"],"prefixes":["132.196.86.0/24"]},{"kw":["chatgpt-user"],"prefixes":["4.151.71.176/28","2603:1030::/32"]}]}

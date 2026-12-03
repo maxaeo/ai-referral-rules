@@ -27,17 +27,34 @@ const report = (...args) => {
 const F = n => join(here, 'fixtures', n);
 
 // nginx：静态资源、POST、Next.js 预取（_rsc=）不算；ChatGPT-User 记成 AI 现场抓取不算来访
-let r = report('--in', F('nginx.log'), '--self', 'example.com');
+let r = report('--in', F('nginx.log'), '--self', 'example.com', '--ranges', F('bot-ranges.json'));
 ok(r.months['2026-11'].aiByPlatform.ChatGPT === 1 && r.months['2026-11'].aiByPlatform['豆包'] === 1, 'nginx 11 月 AI 平台');
 ok(r.months['2026-11'].aiUserFetch.ChatGPT === 1, 'nginx AI 现场抓取');
 ok(r.months['2026-12'].bots.ChatGPT === 1 && r.months['2026-12'].searchByEngine['百度'] === 1, 'nginx 爬虫与搜索');
-ok(r.rowsInScope === 5, `nginx 过滤静态、POST 和 _rsc 预取，实际 ${r.rowsInScope}`);
+ok(r.rowsInScope === 7, `nginx 过滤静态、POST 和 _rsc 预取，实际 ${r.rowsInScope}`);
+// 官方 IP 段核验：自称 ChatGPT-User 但 IP 不在 OpenAI 公布段里的算冒充、不计数；Bytespider 没公布 IP 段，照 UA 算，用途「未说明」
+ok(r.months['2026-11'].ipCheck['ChatGPT·现场抓取'].已核验 === 1 && r.months['2026-11'].ipCheck['ChatGPT·现场抓取'].冒充 === 1, '官方 IP 段核验 已核验 / 冒充');
+ok(r.months['2026-12'].aiBotsByPurpose['训练'] === 1 && r.months['2026-12'].aiBotsByPurpose['未说明'] === 1 && r.months['2026-12'].bots['豆包'] === 1, 'AI 爬虫按用途');
+
+// CDN 离线日志（.gz）：阿里云（方括号时间、"方法 完整URL"）和腾讯云（16 列空格分隔，UA 含空格）；格式按两家官方文档字段顺序构造
+r = report('--in', F('aliyun-cdn_2026_11_08_000000_010000.gz'), '--in', F('tencent-cdn_2026110910-www.example.com-mainland.gz'), '--self', 'example.com');
+ok(r.rowsInScope === 4, `CDN 日志去掉静态资源和 POST，实际 ${r.rowsInScope}`);
+ok(r.months['2026-11'].aiByPlatform['豆包'] === 1 && r.months['2026-11'].aiByPlatform['千问'] === 1 && r.months['2026-11'].aiByPlatform.ChatGPT === 1 && r.months['2026-11'].aiByPlatform['元宝'] === 1, 'CDN 日志 AI 平台（来源页 / App UA / utm）');
+ok(r.months['2026-11'].aiTopPages['/blog/a'] === 1 && r.months['2026-11'].aiTopPages['/pricing'] === 1, 'CDN 日志落地页去掉域名和参数');
 
 // GA4 导出（汇总行，按会话数累加，没有 UV）
 r = report('--in', F('ga4.csv'), '--preset', 'ga4');
 ok(r.aggregated && r.months['2026-11'].uv === null, 'GA4 汇总模式');
 ok(r.months['2026-11'].pv['AI来访'] === 1230 && r.months['2026-11'].pv['搜索'] === 3400 && r.months['2026-11'].pv['直接访问'] === 5000, 'GA4 11 月渠道');
 ok(r.months['2026-12'].aiByPlatform.Perplexity === 15 && r.months['2026-12'].pv['其他引荐'] === 9, 'GA4 12 月');
+
+// 百度统计导出（GBK、带总计行、日期在文件名里、搜索引擎只给名字、utm 访问在「自定义来源」里要靠入口页面拆）
+r = report('--in', F('baidu-sources_20261101-20261130.csv'), '--in', F('baidu-landing_20261101-20261130.csv'), '--preset', 'baidu', '--self', 'example.com');
+const b = r.months['2026-11'];
+ok(b && b.pv['AI来访'] === 22 && b.aiByPlatform.ChatGPT === 15 && b.aiByPlatform['元宝'] === 5 && b.aiByPlatform['豆包'] === 2, '百度统计 AI 来访（来源网站 + 入口页面 utm）');
+ok(b && b.pv['搜索'] === 22 && b.searchByEngine['百度'] === 12 && b.searchByEngine['必应'] === 10 && b.pv['直接访问'] === 150, '百度统计 搜索引擎名字 / 直接访问');
+ok(b && b.pv['其他引荐'] === 6 && b.utmPool.total === 20 && b.utmPool.splitByLandingPage === 19 && b.utmPool.left === 1, '百度统计 自定义来源拆分与剩余');
+ok(r.rowsInScope === 10, `百度统计 跳过总计行和不带 utm 的入口页，实际 ${r.rowsInScope}`);
 
 // 前端打点 + 线索关联：同设备同天、线索时间前最后一次访问
 r = report('--in', F('visits.jsonl'), '--self', 'example.com', '--host', 'example.com,www.example.com', '--leads', F('leads.csv'));

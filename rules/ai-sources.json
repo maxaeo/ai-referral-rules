@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-03b",
+  "version": "2026-12-04",
   "notes": [
     "唯一事实来源：改识别规则只改这个文件，scripts/ 和测试都读它。",
     "判断顺序：爬虫（UA）→ App 内打开（UA）→ AI 来源页域名 → 网址里的 AI 来源参数 → 搜索引擎来源页 → 网址里的搜索来源参数 → 站内跳转 → 其他引荐 → 直接访问。",
@@ -388,67 +388,83 @@
     "aiCrawler": [
       {
         "kw": "gptbot",
-        "platform": "ChatGPT"
+        "platform": "ChatGPT",
+        "purpose": "训练"
       },
       {
         "kw": "oai-searchbot",
-        "platform": "ChatGPT"
+        "platform": "ChatGPT",
+        "purpose": "搜索"
       },
       {
         "kw": "claudebot",
-        "platform": "Claude"
+        "platform": "Claude",
+        "purpose": "训练"
       },
       {
         "kw": "claude-searchbot",
-        "platform": "Claude"
+        "platform": "Claude",
+        "purpose": "搜索"
       },
       {
         "kw": "perplexitybot",
-        "platform": "Perplexity"
+        "platform": "Perplexity",
+        "purpose": "搜索"
       },
       {
         "kw": "kimibot",
-        "platform": "Kimi"
+        "platform": "Kimi",
+        "purpose": "未说明"
       },
       {
         "kw": "kimi-searchbot",
-        "platform": "Kimi"
+        "platform": "Kimi",
+        "purpose": "搜索"
       },
       {
         "kw": "hyspider",
-        "platform": "元宝"
+        "platform": "元宝",
+        "purpose": "未说明"
       },
       {
         "kw": "bytespider",
-        "platform": "豆包"
+        "platform": "豆包",
+        "purpose": "未说明"
       },
       {
         "kw": "amazonbot",
-        "platform": "Amazon"
+        "platform": "Amazon",
+        "purpose": "训练"
       },
       {
         "kw": "amzn-searchbot",
-        "platform": "Amazon"
+        "platform": "Amazon",
+        "purpose": "搜索"
       },
       {
         "kw": "meta-externalagent",
-        "platform": "Meta AI"
+        "platform": "Meta AI",
+        "purpose": "训练"
       },
       {
         "kw": "mistralai-index",
-        "platform": "Mistral"
+        "platform": "Mistral",
+        "purpose": "搜索"
       },
       {
         "kw": "duckassistbot",
-        "platform": "DuckDuckGo"
+        "platform": "DuckDuckGo",
+        "purpose": "搜索"
       },
       {
         "kw": "ai2bot",
-        "platform": "Ai2"
+        "platform": "Ai2",
+        "purpose": "训练"
       },
       {
         "kw": "ccbot",
-        "platform": "Common Crawl"
+        "platform": "Common Crawl",
+        "purpose": "训练"
       }
     ],
     "keywords": [
@@ -460,7 +476,8 @@
       "headlesschrome",
       "facebookexternalhit"
     ],
-    "keywordsWhy": "UA 里带这些关键词的按爬虫排；headlesschrome（无头浏览器）、facebookexternalhit（链接预览）在实测网站的打点里大量出现，普通爬虫名单常漏"
+    "keywordsWhy": "UA 里带这些关键词的按爬虫排；headlesschrome（无头浏览器）、facebookexternalhit（链接预览）在实测网站的打点里大量出现，普通爬虫名单常漏",
+    "aiCrawlerPurposeWhy": "训练 = 抓内容去训练模型；搜索 = 给 AI 搜索建索引，和「被 AI 搜索引用」直接相关。按各家官方爬虫说明页标（OpenAI / Anthropic / Perplexity / Amazon / Meta / DuckDuckGo / Ai2 / Mistral）；CCBot 是公开数据集，主要被拿去训练；Bytespider、HySpider、KimiBot 官方没说明用途，标「未说明」，不猜。kimi-searchbot 按名字标搜索。用户在 AI 里提问时现场来读的（ChatGPT-User 等）在 aiUserFetch，不在这里。"
   },
   "notEvidence": {
     "use_xbridge3 / sec_link_scene=im": "字节系通用容器参数，抖音（UA 含 aweme）也带，不能判为豆包",

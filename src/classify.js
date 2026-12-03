@@ -54,7 +54,7 @@ export function classify(r, opt = {}) {
 
   // 1. 爬虫：先认 AI 现场抓取和 AI 爬虫，再按通用关键词
   for (const b of R.bots.aiUserFetch) if (ual.includes(b.kw)) return { channel: CH.AI_FETCH, platform: b.platform, end: '-', evidence: 'ua:' + b.kw };
-  for (const b of R.bots.aiCrawler) if (ual.includes(b.kw)) return { channel: CH.AI_BOT, platform: b.platform, end: '-', evidence: 'ua:' + b.kw };
+  for (const b of R.bots.aiCrawler) if (ual.includes(b.kw)) return { channel: CH.AI_BOT, platform: b.platform, purpose: b.purpose || '未说明', end: '-', evidence: 'ua:' + b.kw };
   for (const kw of R.bots.keywords) if (ual.includes(kw)) return { channel: CH.BOT, platform: null, end: '-', evidence: 'ua:' + kw };
   // 打点自带的爬虫标记（前端查 navigator.webdriver 等，UA 看不出来的自动化浏览器）
   if (/^(true|1|yes)$/i.test(String(r.bot ?? '').trim())) return { channel: CH.BOT, platform: null, end: '-', evidence: 'flag:bot' };
