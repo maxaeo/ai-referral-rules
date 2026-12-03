@@ -1,0 +1,1124 @@
+[
+ {
+  "name": "AI来访|ChatGPT|referer:chatgpt.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0",
+  "referer": "https://chatgpt.com/",
+  "url": "https://www.example.com/?utm_source=chatgpt.com",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "ChatGPT"
+  }
+ },
+ {
+  "name": "AI来访|ChatGPT|referer:chatgpt.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+  "referer": "https://chatgpt.com/",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "ChatGPT"
+  }
+ },
+ {
+  "name": "AI来访|ChatGPT|referer:chatgpt.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.1 Mobile/15E148 Safari/604.1",
+  "referer": "https://chatgpt.com/",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "ChatGPT"
+  }
+ },
+ {
+  "name": "AI来访|ChatGPT|utm_source:chatgpt.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5 Mobile/15E148 Safari/604.1",
+  "referer": "",
+  "url": "https://www.example.com/?utm_source=chatgpt.com",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "ChatGPT"
+  }
+ },
+ {
+  "name": "AI来访|ChatGPT|utm_source:chatgpt.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5.2 Mobile/15E148 Safari/604.1",
+  "referer": "",
+  "url": "https://www.example.com/?utm_source=chatgpt.com",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "ChatGPT"
+  }
+ },
+ {
+  "name": "AI来访|ChatGPT|utm_source:chatgpt.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+  "referer": "",
+  "url": "https://www.example.com/?utm_source=chatgpt.com",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "ChatGPT"
+  }
+ },
+ {
+  "name": "AI来访|Claude|ua:claude/",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Claude/1.46388.4 Chrome/148.0.7778.280 Safari/537.36",
+  "referer": "",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "Claude"
+  }
+ },
+ {
+  "name": "AI来访|Copilot|referer:copilot.microsoft.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0",
+  "referer": "https://copilot.microsoft.com/",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "Copilot"
+  }
+ },
+ {
+  "name": "AI来访|Dola|ua:appname/dola",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Linux; Android 15; TECNO KM4 Build/AP3A.240905.015.A2; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/150.0.7871.46 Mobile Safari/537.36;AppTheme/light;cici;AppName/Dola",
+  "referer": "",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "Dola"
+  }
+ },
+ {
+  "name": "AI来访|Dola|ua:appname/dola",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Linux; Android 16; 24090RA29G Build/BP2A.250605.031.A3; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/148.0.7778.178 Mobile Safari/537.36;AppTheme/light;cici;AppName/Dola",
+  "referer": "",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "Dola"
+  }
+ },
+ {
+  "name": "AI来访|Dola|ua:appname/dola",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Linux; Android 16; ELI-NX9 Build/HONORELI-N39; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.7632.159 Mobile Safari/537.36;AppTheme/light;cici;AppName/Dola",
+  "referer": "",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "Dola"
+  }
+ },
+ {
+  "name": "AI来访|Gemini|referer:gemini.google.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
+  "referer": "https://gemini.google.com/",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "Gemini"
+  }
+ },
+ {
+  "name": "AI来访|Gemini|referer:gemini.google.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+  "referer": "https://gemini.google.com/",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "Gemini"
+  }
+ },
+ {
+  "name": "AI来访|Gemini|referer:gemini.google.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
+  "referer": "https://gemini.google.com/",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "Gemini"
+  }
+ },
+ {
+  "name": "AI来访|Kimi|ua:kimi/",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Linux; Android 14; PGBM10 Build/UKQ1.230924.001; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/117.0.0.0 Mobile Safari/537.36 Kimi/2.4.0",
+  "referer": "",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "Kimi"
+  }
+ },
+ {
+  "name": "AI来访|Kimi|ua:kimi/",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Phone; OpenHarmony 6.1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36  ArkWeb/6.1.0.120 MobileKimi/3.0.8",
+  "referer": "",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "Kimi"
+  }
+ },
+ {
+  "name": "AI来访|Kimi|ua:kimi/",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Linux; Android 14; moto g04s Build/ULAS34.89-208-4; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/150.0.7871.181 Mobile Safari/537.36 Kimi/3.0.5",
+  "referer": "https://www.example.com/",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "Kimi"
+  }
+ },
+ {
+  "name": "AI来访|Perplexity|referer:perplexity.ai",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+  "referer": "https://www.perplexity.ai/",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "Perplexity"
+  }
+ },
+ {
+  "name": "AI来访|元宝|referer:yuanbao.tencent.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+  "referer": "https://yuanbao.tencent.com/",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "元宝"
+  }
+ },
+ {
+  "name": "AI来访|元宝|referer:yuanbao.tencent.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36 QQBrowser/21.2.8893.400",
+  "referer": "https://yuanbao.tencent.com/",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "元宝"
+  }
+ },
+ {
+  "name": "AI来访|元宝|referer:yuanbao.tencent.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36 QQBrowser/21.1.8713.400",
+  "referer": "https://yuanbao.tencent.com/",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "元宝"
+  }
+ },
+ {
+  "name": "AI来访|元宝|ua:yuanbao/",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Linux; Android 12; LIO-AN00m Build/HUAWEILIO-AN00m; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/109.0.5414.86 TBS/047803 Mobile Safari/537.36 YuanBao/2.78.0 app_version/2.78.0.41 app_lang/zh-CN app_theme/light app_font_size_level/2 web_sdk/1",
+  "referer": "",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "元宝"
+  }
+ },
+ {
+  "name": "AI来访|元宝|ua:yuanbao/",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 YuanBao/2.73.0 app_version/2.73.0.31 app_lang/zh-CN app_theme/light app_font_size_level/2 web_sdk/1",
+  "referer": "",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "元宝"
+  }
+ },
+ {
+  "name": "AI来访|元宝|ua:yuanbao/",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Linux; Android 12; MRT-AL10 Build/HUAWEIMRT-AL10; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/109.0.5414.86 TBS/047803 Mobile Safari/537.36 YuanBao/2.75.0 app_version/2.75.0.38 app_lang/zh-CN app_theme/light app_font_size_level/2 droitong/1 web_sdk/1",
+  "referer": "",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "元宝"
+  }
+ },
+ {
+  "name": "AI来访|千问|referer:qianwen.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0",
+  "referer": "https://www.qianwen.com/chat/<id>",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "千问"
+  }
+ },
+ {
+  "name": "AI来访|千问|referer:qianwen.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36",
+  "referer": "https://www.qianwen.com/chat/<id>",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "千问"
+  }
+ },
+ {
+  "name": "AI来访|千问|referer:qianwen.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+  "referer": "https://www.qianwen.com/chat/<id>",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "千问"
+  }
+ },
+ {
+  "name": "AI来访|千问|ua:aliapp(tongyi",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 26_5 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/23F77 AliApp(TONGYI/6.12.5.2922)/6.12.5.2922 UTD_ID/<id> Mobile WindVane/8.7.2 1179x2556",
+  "referer": "",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "千问"
+  }
+ },
+ {
+  "name": "AI来访|千问|ua:aliapp(tongyi",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Linux; Android 16; MTN-AN00 Build/HONORMTN-AN00; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/123.0.6312.80 Mobile Safari/537.36 AliApp(tongyi/6.11.6.2913) TTID/<id> UTD_ID/<id>",
+  "referer": "",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "千问"
+  }
+ },
+ {
+  "name": "AI来访|千问|ua:aliapp(tongyi",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Linux; Android 15; XT2301-5 Build/V1TR35H.86-37-5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/123.0.6312.80 Mobile Safari/537.36 AliApp(tongyi/6.2.9.2793) TTID/<id>",
+  "referer": "",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "千问"
+  }
+ },
+ {
+  "name": "AI来访|扣子|referer:coze.cn",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+  "referer": "https://www.coze.cn/",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "扣子"
+  }
+ },
+ {
+  "name": "AI来访|扣子|referer:coze.cn",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
+  "referer": "https://www.coze.cn/",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "扣子"
+  }
+ },
+ {
+  "name": "AI来访|扣子|referer:coze.cn",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
+  "referer": "https://www.coze.cn/",
+  "url": "https://example.com/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "扣子"
+  }
+ },
+ {
+  "name": "AI来访|搜狗AI|referer:aisearch.sogou.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/116.0.5845.97 Safari/537.36 Core/1.116.616.400 QQBrowser/20.1.7232.400",
+  "referer": "https://aisearch.sogou.com/link",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "搜狗AI"
+  }
+ },
+ {
+  "name": "AI来访|搜狗AI|referer:aisearch.sogou.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36 QQBrowser/21.0.6.203",
+  "referer": "https://aisearch.sogou.com/link",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "搜狗AI"
+  }
+ },
+ {
+  "name": "AI来访|搜狗AI|referer:aisearch.sogou.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/116.0.5845.97 Safari/537.36 Core/1.116.520.400 QQBrowser/19.2.6473.400",
+  "referer": "https://aisearch.sogou.com/link",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "搜狗AI"
+  }
+ },
+ {
+  "name": "AI来访|文心|referer:wenxin.baidu.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "referer": "https://wenxin.baidu.com/",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "文心"
+  }
+ },
+ {
+  "name": "AI来访|文心|referer:wenxin.baidu.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0",
+  "referer": "https://wenxin.baidu.com/",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "文心"
+  }
+ },
+ {
+  "name": "AI来访|文心|referer:wenxin.baidu.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36",
+  "referer": "https://wenxin.baidu.com/",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "文心"
+  }
+ },
+ {
+  "name": "AI来访|百度AI|referer:chat.baidu.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5.2 Safari/605.1.15",
+  "referer": "https://chat.baidu.com/",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "百度AI"
+  }
+ },
+ {
+  "name": "AI来访|百度AI|referer:chat.baidu.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/101.0.4951.64 Safari/537.36",
+  "referer": "https://chat.baidu.com/",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "百度AI"
+  }
+ },
+ {
+  "name": "AI来访|百度AI|referer:chat.baidu.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+  "referer": "https://chat.baidu.com/",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "百度AI"
+  }
+ },
+ {
+  "name": "AI来访|纳米AI|referer:n.cn",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.5735.289 Safari/537.36",
+  "referer": "https://www.n.cn/search/<id>",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "纳米AI"
+  }
+ },
+ {
+  "name": "AI来访|纳米AI|referer:n.cn",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.6261.95 Safari/537.36",
+  "referer": "https://www.n.cn/search/<id>",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "纳米AI"
+  }
+ },
+ {
+  "name": "AI来访|讯飞星火|referer:xinghuo.xfyun.cn",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36",
+  "referer": "https://xinghuo.xfyun.cn/",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "讯飞星火"
+  }
+ },
+ {
+  "name": "AI来访|豆包|referer:doubao.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+  "referer": "https://www.doubao.com/",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "豆包"
+  }
+ },
+ {
+  "name": "AI来访|豆包|referer:doubao.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36",
+  "referer": "https://www.doubao.com/",
+  "url": "https://example.com/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "豆包"
+  }
+ },
+ {
+  "name": "AI来访|豆包|referer:doubao.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36",
+  "referer": "https://www.doubao.com/",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "豆包"
+  }
+ },
+ {
+  "name": "AI来访|豆包|ua:doubao",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 doubao_14.3.0 JsSdk/2.0 NetType/MOBILE Channel/App Store Rifle_14.3.0 WKWebView/1 Bullet/1 doubao/14.3.0 BulletTag/<id> BytedanceWebview/d8a21c6 aid/482431 argus_biz/anniex FalconTag/<uuid> ",
+  "referer": "",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "豆包"
+  }
+ },
+ {
+  "name": "AI来访|豆包|ua:doubao",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Linux; Android 12; BNE-AL00 Build/HUAWEIBNE-AL00; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/114.0.5735.196 Mobile Safari/537.36;AppTheme/light;doubao;AppName/doubao IsPreInstallApp/0 aid/482431 argus_biz/anniex BytedanceWebview/d8a21c6",
+  "referer": "https://www.example.com/blog/english/148822/?use_xbridge3=true&sec_link_scene=im",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "豆包"
+  }
+ },
+ {
+  "name": "AI来访|豆包|ua:doubao",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 16_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 doubao_14.3.0 JsSdk/2.0 NetType/MOBILE Channel/App Store Rifle_14.3.0 WKWebView/1 Bullet/1 doubao/14.3.0 BulletTag/<id> BytedanceWebview/d8a21c6 aid/482431 argus_biz/anniex FalconTag/<uuid> ",
+  "referer": "",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "豆包"
+  }
+ },
+ {
+  "name": "反例:Edge 新标签页 ntp.msn.cn 不是纳米AI",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0",
+  "referer": "https://ntp.msn.cn/",
+  "url": "https://example.com/",
+  "expect": {
+   "channel": "其他引荐",
+   "platform": "ntp.msn.cn"
+  }
+ },
+ {
+  "name": "反例:Edge 新标签页 ntp.msn.cn 不是纳米AI",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0",
+  "referer": "https://ntp.msn.cn/",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "其他引荐",
+   "platform": "ntp.msn.cn"
+  }
+ },
+ {
+  "name": "反例:Edge 新标签页 ntp.msn.cn 不是纳米AI",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36 Edg/143.0.0.0",
+  "referer": "https://ntp.msn.cn/",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "其他引荐",
+   "platform": "ntp.msn.cn"
+  }
+ },
+ {
+  "name": "反例:UA 里的 kimi 是手机型号",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Linux; Android 9; kimi M2Pro Build/PPR1.180610.011; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/66.0.3359.158 Safari/537.36",
+  "referer": "https://www.example.com/",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "站内",
+   "platform": null
+  }
+ },
+ {
+  "name": "反例:UA 里的 kimi 是手机型号",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Linux; Android 9; kimi M2Pro Build/PPR1.180610.011; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/66.0.3359.158 Safari/537.36",
+  "referer": "https://m.baidu.com/bd_page_type=1/w=0_10_/t=iphone/l=1/tc",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "搜索",
+   "platform": "百度"
+  }
+ },
+ {
+  "name": "反例:UA 里的 kimi 是手机型号",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Linux; Android 9; kimi M7 Build/PPR1.180610.011; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/66.0.3359.158 Safari/537.36",
+  "referer": "",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "直接访问",
+   "platform": null
+  }
+ },
+ {
+  "name": "反例:geo.aidso.com 不是 360 搜索",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
+  "referer": "https://geo.aidso.com/",
+  "url": "https://example.com/",
+  "expect": {
+   "channel": "其他引荐",
+   "platform": "geo.aidso.com"
+  }
+ },
+ {
+  "name": "反例:geo.aidso.com 不是 360 搜索",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
+  "referer": "https://geo.aidso.com/",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "其他引荐",
+   "platform": "geo.aidso.com"
+  }
+ },
+ {
+  "name": "反例:geo.aidso.com 不是 360 搜索",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+  "referer": "https://geo.aidso.com/",
+  "url": "https://example.com/",
+  "expect": {
+   "channel": "其他引荐",
+   "platform": "geo.aidso.com"
+  }
+ },
+ {
+  "name": "反例:抖音 App 内打开（字节容器参数不能判豆包）",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Linux; Android 13; PFFM10 Build/TP1A.220905.001; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/88.0.4324.181 Mobile Safari/537.36 aweme_250000 JsSdk/1.0 NetType/WIFI Channel/31725782a AppName/aweme app_version/25.0.0 ByteLocale/zh-CN Region/CN AppSkin/white AppTheme/light BULLET/1 BytedanceWebview/d8a21c6 TTWebView/0881130048402",
+  "referer": "",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "直接访问",
+   "platform": null
+  }
+ },
+ {
+  "name": "反例:抖音 App 内打开（字节容器参数不能判豆包）",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Linux; Android 10; HD1900 Build/QKQ1.190716.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/75.0.3770.156 Mobile Safari/537.36  aweme_230400 JsSdk/1.0 NetType/WIFI  AppName/aweme app_version/23.4.0 ByteLocale/zh-CN Region/CN AppSkin/white AppTheme/light BytedanceWebview/d8a21c6 WebView/075113004008",
+  "referer": "",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "直接访问",
+   "platform": null
+  }
+ },
+ {
+  "name": "反例:抖音 App 内打开（字节容器参数不能判豆包）",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Linux; Android 13; PFFM10 Build/TP1A.220905.001; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/88.0.4324.181 Mobile Safari/537.36 aweme_250000 JsSdk/1.0 NetType/WIFI Channel/31725782a AppName/aweme app_version/25.0.0 ByteLocale/zh-CN Region/CN AppSkin/white AppTheme/light BULLET/1 BytedanceWebview/d8a21c6 TTWebView/0881130048402",
+  "referer": "",
+  "url": "https://example.com/?use_xbridge3=true&sec_link_scene=im",
+  "expect": {
+   "channel": "直接访问",
+   "platform": null
+  }
+ },
+ {
+  "name": "反例:百度App/夸克 无来源页 不判 AI",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Linux; Android 12; FOA-AL00 Build/HUAWEIFOA-AL00; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/97.0.4692.98 Mobile Safari/537.36 T7/15.68 BDOS/1.0 (HarmonyOS 3.0.0) SP-engine/3.60.0 bd_dvt/0 baiduboxapp/15.69.0.10 (Baidu; P1 12) NABar/1.0",
+  "referer": "",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "直接访问",
+   "platform": null
+  }
+ },
+ {
+  "name": "反例:百度App/夸克 无来源页 不判 AI",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Linux; U; Android 16; zh-Hans-CN; BVL-AN16 Build/HONORBVL-AN16) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/144.0.7559.86 Quark/10.14.0.1115 Mobile Safari/537.36",
+  "referer": "",
+  "url": "https://example.com/",
+  "expect": {
+   "channel": "直接访问",
+   "platform": null
+  }
+ },
+ {
+  "name": "反例:百度App/夸克 无来源页 不判 AI",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 QuarkPC/6.8.2.847",
+  "referer": "",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "直接访问",
+   "platform": null
+  }
+ },
+ {
+  "name": "搜索|360搜索|referer:so.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36",
+  "referer": "https://www.so.com/link",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "搜索",
+   "platform": "360搜索"
+  }
+ },
+ {
+  "name": "搜索|360搜索|referer:so.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/86.0.4240.198 Safari/537.36",
+  "referer": "https://www.so.com/link",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "搜索",
+   "platform": "360搜索"
+  }
+ },
+ {
+  "name": "搜索|360搜索|referer:so.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36",
+  "referer": "https://www.so.com/link",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "搜索",
+   "platform": "360搜索"
+  }
+ },
+ {
+  "name": "搜索|DuckDuckGo|referer:duckduckgo.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:148.0) Gecko/20100101 Firefox/148.0",
+  "referer": "https://duckduckgo.com/",
+  "url": "https://example.com/",
+  "expect": {
+   "channel": "搜索",
+   "platform": "DuckDuckGo"
+  }
+ },
+ {
+  "name": "搜索|DuckDuckGo|referer:duckduckgo.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+  "referer": "https://duckduckgo.com/",
+  "url": "https://example.com/",
+  "expect": {
+   "channel": "搜索",
+   "platform": "DuckDuckGo"
+  }
+ },
+ {
+  "name": "搜索|DuckDuckGo|referer:duckduckgo.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.36",
+  "referer": "https://duckduckgo.com/",
+  "url": "https://example.com/",
+  "expect": {
+   "channel": "搜索",
+   "platform": "DuckDuckGo"
+  }
+ },
+ {
+  "name": "搜索|Google|referer:google.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Mobile Safari/537.36",
+  "referer": "https://www.google.com/",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "搜索",
+   "platform": "Google"
+  }
+ },
+ {
+  "name": "搜索|Google|referer:google.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_11_6) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.0.0 Safari/537.36",
+  "referer": "https://www.google.com/",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "搜索",
+   "platform": "Google"
+  }
+ },
+ {
+  "name": "搜索|Google|referer:google.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+  "referer": "https://www.google.com/",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "搜索",
+   "platform": "Google"
+  }
+ },
+ {
+  "name": "搜索|Google|referer:google.com.hk",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+  "referer": "https://www.google.com.hk/",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "搜索",
+   "platform": "Google"
+  }
+ },
+ {
+  "name": "搜索|Google|referer:google.com.hk",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+  "referer": "https://www.google.com.hk/",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "搜索",
+   "platform": "Google"
+  }
+ },
+ {
+  "name": "搜索|Google|referer:google.com.hk",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5.2 Mobile/15E148 Safari/604.1",
+  "referer": "https://www.google.com.hk/",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "搜索",
+   "platform": "Google"
+  }
+ },
+ {
+  "name": "搜索|Yahoo|referer:yahoo.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Mobile Safari/537.36",
+  "referer": "https://ph.search.yahoo.com/",
+  "url": "https://example.com/",
+  "expect": {
+   "channel": "搜索",
+   "platform": "Yahoo"
+  }
+ },
+ {
+  "name": "搜索|Yahoo|referer:yahoo.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+  "referer": "https://ph.search.yahoo.com/",
+  "url": "https://example.com/",
+  "expect": {
+   "channel": "搜索",
+   "platform": "Yahoo"
+  }
+ },
+ {
+  "name": "搜索|Yahoo|referer:yahoo.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+  "referer": "https://ca.search.yahoo.com/",
+  "url": "https://example.com/",
+  "expect": {
+   "channel": "搜索",
+   "platform": "Yahoo"
+  }
+ },
+ {
+  "name": "搜索|Yandex|referer:yandex.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Linux; U; Android 13; zh-CN; V2118A Build/TP1A.220624.014) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/100.0.4896.58 Quark/10.12.5.1100 Mobile Safari/537.36",
+  "referer": "https://yandex.com/",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "搜索",
+   "platform": "Yandex"
+  }
+ },
+ {
+  "name": "搜索|Yandex|referer:yandex.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Linux; U; Android 15; zh-Hans-CN; ALI-AN00 Build/HONORALI-AN00) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/144.0.7559.86 Quark/10.12.5.1100 Mobile Safari/537.36",
+  "referer": "https://yandex.com/",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "搜索",
+   "platform": "Yandex"
+  }
+ },
+ {
+  "name": "搜索|Yandex|referer:yandex.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Linux; Android 16; V2458A) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.6778.200 Mobile Safari/537.36 VivoBrowser/29.9.0.0",
+  "referer": "https://yandex.com/",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "搜索",
+   "platform": "Yandex"
+  }
+ },
+ {
+  "name": "搜索|Yandex|referer:yandex.ru",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 YaBrowser/26.4.0.0 Safari/537.36",
+  "referer": "https://yandex.ru/",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "搜索",
+   "platform": "Yandex"
+  }
+ },
+ {
+  "name": "搜索|Yandex|referer:yandex.ru",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 YaBrowser/25.12.0.0 Safari/537.36",
+  "referer": "https://yandex.ru/",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "搜索",
+   "platform": "Yandex"
+  }
+ },
+ {
+  "name": "搜索|Yandex|referer:yandex.ru",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36 Edg/144.0.0.0",
+  "referer": "https://yandex.ru/",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "搜索",
+   "platform": "Yandex"
+  }
+ },
+ {
+  "name": "搜索|夸克|referer:quark.cn",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36 QuarkPC/7.0.0.907",
+  "referer": "https://www.quark.cn/s/<id>",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "搜索",
+   "platform": "夸克"
+  }
+ },
+ {
+  "name": "搜索|夸克|referer:quark.cn",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36 QuarkPC/7.0.0.907",
+  "referer": "https://www.quark.cn/s/<id>",
+  "url": "https://example.com/",
+  "expect": {
+   "channel": "搜索",
+   "platform": "夸克"
+  }
+ },
+ {
+  "name": "搜索|夸克|referer:quark.cn",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36 QuarkPC/6.9.1.868",
+  "referer": "https://www.quark.cn/s/<id>",
+  "url": "https://example.com/",
+  "expect": {
+   "channel": "搜索",
+   "platform": "夸克"
+  }
+ },
+ {
+  "name": "搜索|必应|referer:bing.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0",
+  "referer": "https://cn.bing.com/",
+  "url": "https://example.com/",
+  "expect": {
+   "channel": "搜索",
+   "platform": "必应"
+  }
+ },
+ {
+  "name": "搜索|必应|referer:bing.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+  "referer": "https://cn.bing.com/",
+  "url": "https://example.com/",
+  "expect": {
+   "channel": "搜索",
+   "platform": "必应"
+  }
+ },
+ {
+  "name": "搜索|必应|referer:bing.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 SLBrowser/9.0.8.5161 SLBChan/112 SLBVPV/64-bit",
+  "referer": "https://cn.bing.com/",
+  "url": "https://example.com/",
+  "expect": {
+   "channel": "搜索",
+   "platform": "必应"
+  }
+ },
+ {
+  "name": "搜索|搜狗|referer:sogou.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Linux; Android 9; XD-SDB21-2201) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/78.0.3904.96 Safari/537.36",
+  "referer": "https://m.sogou.com/web/searchList.jsp",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "搜索",
+   "platform": "搜狗"
+  }
+ },
+ {
+  "name": "搜索|搜狗|referer:sogou.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36 QQBrowser/21.5.9239.400",
+  "referer": "https://www.sogou.com/link",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "搜索",
+   "platform": "搜狗"
+  }
+ },
+ {
+  "name": "搜索|搜狗|referer:sogou.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Linux; U; Android 9; zh-cn; XDH-25-B3 Build/PPR1.180610.011) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/121.0.6167.71 MQQBrowser/20.3 Mobile Safari/537.36 COVC/048801",
+  "referer": "https://m.sogou.com/",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "搜索",
+   "platform": "搜狗"
+  }
+ },
+ {
+  "name": "搜索|百度|referer:baidu.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Linux; Android 16; V2405A) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.6778.200 Mobile Safari/537.36 VivoBrowser/30.0.45.0",
+  "referer": "https://m.baidu.com/bd_page_type=1/w=0_10_/t=iphone/l=1/tc",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "搜索",
+   "platform": "百度"
+  }
+ },
+ {
+  "name": "搜索|百度|referer:baidu.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+  "referer": "https://www.baidu.com/link",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "搜索",
+   "platform": "百度"
+  }
+ },
+ {
+  "name": "搜索|百度|referer:baidu.com",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0",
+  "referer": "https://www.baidu.com/",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "搜索",
+   "platform": "百度"
+  }
+ },
+ {
+  "name": "搜索|神马|referer:sm.cn",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_2 like Mac OS X; zh-CN) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19C57 UCBrowser/18.10.1.3003 Mobile  AliApp(TUnionSDK/0.1.20.4)",
+  "referer": "https://so.m.sm.cn/",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "搜索",
+   "platform": "神马"
+  }
+ },
+ {
+  "name": "搜索|神马|referer:sm.cn",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (iPad; CPU OS 26_5 like Mac OS X; zh-CN) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/23F77 UCBrowser/17.1.9.7039 Mobile  AliApp(TUnionSDK/0.1.20.4)",
+  "referer": "https://so.m.sm.cn/",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "搜索",
+   "platform": "神马"
+  }
+ },
+ {
+  "name": "搜索|神马|referer:sm.cn",
+  "source": "某国内教育网站 2026-01～11 前端打点（脱敏）",
+  "ua": "Mozilla/5.0 (Linux; U; Android 13; zh-CN; M00070201 Build/TP1A.220624.014) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/100.0.4896.58 UCBrowser/16.3.4.1285 Mobile Safari/537.36",
+  "referer": "https://so.m.sm.cn/s",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "搜索",
+   "platform": "神马"
+  }
+ }
+]

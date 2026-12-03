@@ -1,0 +1,53 @@
+{
+  "name": "ai-referral-rules",
+  "version": "0.1.0",
+  "description": "Identify human visits referred by AI assistants (ChatGPT, Doubao, Yuanbao, Qwen, Kimi, DeepSeek, Gemini, Claude, Perplexity...) in your existing access logs or analytics exports, including in-app browser opens with no referrer.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./rules": "./rules/ai-sources.json"
+  },
+  "bin": {
+    "ai-referral-report": "bin/ai-referral-report.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "rules",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test/run.js"
+  },
+  "keywords": [
+    "ai-referral",
+    "ai-traffic",
+    "ai-search",
+    "geo",
+    "aeo",
+    "generative-engine-optimization",
+    "chatgpt",
+    "doubao",
+    "deepseek",
+    "user-agent",
+    "referrer",
+    "nginx",
+    "ga4",
+    "analytics"
+  ],
+  "author": "MaxAEO",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/maxaeo/ai-referral-rules.git"
+  },
+  "bugs": {
+    "url": "https://github.com/maxaeo/ai-referral-rules/issues"
+  },
+  "homepage": "https://github.com/maxaeo/ai-referral-rules#readme",
+  "engines": {
+    "node": ">=20"
+  }
+}

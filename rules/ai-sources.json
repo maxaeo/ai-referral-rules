@@ -1,0 +1,474 @@
+{
+  "version": "2026-12-03b",
+  "notes": [
+    "唯一事实来源：改识别规则只改这个文件，scripts/ 和测试都读它。",
+    "判断顺序：爬虫（UA）→ App 内打开（UA）→ AI 来源页域名 → 网址里的 AI 来源参数 → 搜索引擎来源页 → 网址里的搜索来源参数 → 站内跳转 → 其他引荐 → 直接访问。",
+    "UA 关键词一律转小写再比；来源页按完整域名或其子域匹配（子串匹配会把 ntp.msn.cn 当成 n.cn）。",
+    "AI 域名可能是搜索引擎的子域（wenxin.baidu.com / chat.baidu.com / aisearch.sogou.com），所以先判 AI 再判搜索。",
+    "来源：国内教育、B2B SaaS、AI 视频工具三个网站 2026 年的前端打点和服务器日志实测 + GEOInflow（MIT）config/liekan/ai-platform-coverage.json 53fa631 取并集。"
+  ],
+  "ua": [
+    {
+      "kw": "doubao",
+      "platform": "豆包",
+      "end": "App",
+      "why": "安卓 AppName/doubao、iOS doubao_13.5.0"
+    },
+    {
+      "kw": "482431",
+      "platform": "豆包",
+      "end": "App",
+      "why": "豆包三端共用的 App 编号 aid/482431"
+    },
+    {
+      "kw": "nova_ai",
+      "platform": "豆包",
+      "end": "App",
+      "why": "鸿蒙版 AppName/nova_ai"
+    },
+    {
+      "kw": "yuanbao/",
+      "platform": "元宝",
+      "end": "App",
+      "why": "UA 写作 YuanBao/x.y"
+    },
+    {
+      "kw": "aliapp(tongyi",
+      "platform": "千问",
+      "end": "App",
+      "why": "AliApp(TONGYI/x.y)"
+    },
+    {
+      "kw": "kimi/",
+      "platform": "Kimi",
+      "end": "App",
+      "why": "Kimi/3.0.5、MobileKimi/3.0.8；不能只写 kimi，会撞手机型号 kimi M2Pro"
+    },
+    {
+      "kw": "appname/dola",
+      "platform": "Dola",
+      "end": "App",
+      "why": "字节海外版，UA 同时带 cici"
+    },
+    {
+      "kw": "claude/",
+      "platform": "Claude",
+      "end": "客户端",
+      "why": "Claude 桌面端"
+    }
+  ],
+  "referer": [
+    {
+      "domain": "doubao.com",
+      "platform": "豆包"
+    },
+    {
+      "domain": "coze.cn",
+      "platform": "扣子"
+    },
+    {
+      "domain": "trae.cn",
+      "platform": "Trae"
+    },
+    {
+      "domain": "chatgpt.com",
+      "platform": "ChatGPT"
+    },
+    {
+      "domain": "chat.openai.com",
+      "platform": "ChatGPT"
+    },
+    {
+      "domain": "yuanbao.tencent.com",
+      "platform": "元宝"
+    },
+    {
+      "domain": "ima.qq.com",
+      "platform": "ima"
+    },
+    {
+      "domain": "qianwen.com",
+      "platform": "千问"
+    },
+    {
+      "domain": "tongyi.com",
+      "platform": "千问"
+    },
+    {
+      "domain": "tongyi.aliyun.com",
+      "platform": "千问"
+    },
+    {
+      "domain": "chat.qwen.ai",
+      "platform": "千问"
+    },
+    {
+      "domain": "kimi.com",
+      "platform": "Kimi"
+    },
+    {
+      "domain": "kimi.ai",
+      "platform": "Kimi"
+    },
+    {
+      "domain": "moonshot.cn",
+      "platform": "Kimi"
+    },
+    {
+      "domain": "deepseek.com",
+      "platform": "DeepSeek"
+    },
+    {
+      "domain": "wenxin.baidu.com",
+      "platform": "文心",
+      "why": "2026-09-20 实测会传来源"
+    },
+    {
+      "domain": "yiyan.baidu.com",
+      "platform": "文心"
+    },
+    {
+      "domain": "chat.baidu.com",
+      "platform": "百度AI"
+    },
+    {
+      "domain": "aisearch.sogou.com",
+      "platform": "搜狗AI",
+      "why": "链接经 /link?url= 跳转"
+    },
+    {
+      "domain": "metaso.cn",
+      "platform": "秘塔"
+    },
+    {
+      "domain": "chatglm.cn",
+      "platform": "智谱清言"
+    },
+    {
+      "domain": "xinghuo.xfyun.cn",
+      "platform": "讯飞星火"
+    },
+    {
+      "domain": "n.cn",
+      "platform": "纳米AI"
+    },
+    {
+      "domain": "agent.minimax.io",
+      "platform": "MiniMax"
+    },
+    {
+      "domain": "chat.stepfun.com",
+      "platform": "阶跃星辰"
+    },
+    {
+      "domain": "tiangong.cn",
+      "platform": "天工"
+    },
+    {
+      "domain": "chat.sensetime.com",
+      "platform": "商量"
+    },
+    {
+      "domain": "manus.im",
+      "platform": "Manus"
+    },
+    {
+      "domain": "cue.im",
+      "platform": "Cue"
+    },
+    {
+      "domain": "perplexity.ai",
+      "platform": "Perplexity"
+    },
+    {
+      "domain": "gemini.google.com",
+      "platform": "Gemini"
+    },
+    {
+      "domain": "copilot.microsoft.com",
+      "platform": "Copilot"
+    },
+    {
+      "domain": "claude.ai",
+      "platform": "Claude"
+    },
+    {
+      "domain": "you.com",
+      "platform": "You.com"
+    },
+    {
+      "domain": "meta.ai",
+      "platform": "Meta AI",
+      "why": "回答里的链接经 l.meta.ai 跳转，实测会传来源"
+    },
+    {
+      "domain": "bing.com",
+      "path": "/chat",
+      "platform": "Copilot",
+      "why": "必应主域是搜索，只有 /chat 路径是 Copilot；多数浏览器只回传域名，这条只在带路径时生效"
+    }
+  ],
+  "utmAiAliases": {
+    "chatgpt": "ChatGPT",
+    "chatgpt.com": "ChatGPT",
+    "openai": "ChatGPT",
+    "perplexity": "Perplexity",
+    "claude": "Claude",
+    "gemini": "Gemini",
+    "copilot": "Copilot",
+    "doubao": "豆包",
+    "kimi": "Kimi",
+    "yiyan": "文心",
+    "deepseek": "DeepSeek",
+    "qwen": "千问",
+    "qianwen": "千问",
+    "yuanbao": "元宝",
+    "ima": "ima",
+    "chatglm": "智谱清言",
+    "metaso": "秘塔",
+    "xinghuo": "讯飞星火",
+    "minimax": "MiniMax",
+    "stepfun": "阶跃星辰",
+    "tiangong": "天工",
+    "namiai": "纳米AI",
+    "coze": "扣子",
+    "trae": "Trae",
+    "manus": "Manus",
+    "cue": "Cue"
+  },
+  "search": [
+    {
+      "domain": "baidu.com",
+      "name": "百度"
+    },
+    {
+      "domain": "bing.com",
+      "name": "必应",
+      "why": "必应主域是搜索，只有 /chat 路径是 Copilot；多数浏览器只回传域名，这条只在带路径时生效"
+    },
+    {
+      "domain": "sogou.com",
+      "name": "搜狗"
+    },
+    {
+      "domain": "so.com",
+      "name": "360搜索"
+    },
+    {
+      "domain": "haosou.com",
+      "name": "360搜索"
+    },
+    {
+      "domain": "360.cn",
+      "name": "360搜索"
+    },
+    {
+      "domain": "google.com",
+      "name": "Google"
+    },
+    {
+      "domain": "google.com.hk",
+      "name": "Google"
+    },
+    {
+      "domain": "google.cn",
+      "name": "Google"
+    },
+    {
+      "domain": "sm.cn",
+      "name": "神马"
+    },
+    {
+      "domain": "quark.cn",
+      "name": "夸克",
+      "why": "夸克里 AI 回答和普通搜索分不开，归搜索、单列"
+    },
+    {
+      "domain": "yandex.com",
+      "name": "Yandex"
+    },
+    {
+      "domain": "yandex.ru",
+      "name": "Yandex"
+    },
+    {
+      "domain": "yahoo.com",
+      "name": "Yahoo"
+    },
+    {
+      "domain": "duckduckgo.com",
+      "name": "DuckDuckGo"
+    },
+    {
+      "domain": "yahoo.co.jp",
+      "name": "Yahoo",
+      "why": "以下 5 个是海外站实测出现在「其他引荐」里的搜索引擎"
+    },
+    {
+      "domain": "search.brave.com",
+      "name": "Brave"
+    },
+    {
+      "domain": "naver.com",
+      "name": "Naver"
+    },
+    {
+      "domain": "coccoc.com",
+      "name": "Cốc Cốc"
+    },
+    {
+      "domain": "ecosia.org",
+      "name": "Ecosia"
+    }
+  ],
+  "utmSearchAliases": {
+    "360": "360搜索",
+    "google": "Google",
+    "bing": "必应",
+    "baidu": "百度",
+    "sogou": "搜狗",
+    "so": "360搜索",
+    "duckduckgo": "DuckDuckGo",
+    "yahoo": "Yahoo"
+  },
+  "nonSearchMedia": [
+    "email",
+    "e-mail",
+    "newsletter",
+    "sms",
+    "social",
+    "paid_social",
+    "paid-social",
+    "display",
+    "affiliate",
+    "push",
+    "banner"
+  ],
+  "bots": {
+    "aiUserFetch": [
+      {
+        "kw": "chatgpt-user",
+        "platform": "ChatGPT"
+      },
+      {
+        "kw": "claude-user",
+        "platform": "Claude"
+      },
+      {
+        "kw": "perplexity-user",
+        "platform": "Perplexity"
+      },
+      {
+        "kw": "kimi-user",
+        "platform": "Kimi",
+        "why": "GEOInflow 目录有；我们的样本里没见过，保留以免漏判"
+      },
+      {
+        "kw": "mistralai-user",
+        "platform": "Mistral"
+      },
+      {
+        "kw": "meta-externalfetcher",
+        "platform": "Meta AI"
+      },
+      {
+        "kw": "exauser",
+        "platform": "Exa"
+      },
+      {
+        "kw": "amzn-user",
+        "platform": "Amazon"
+      },
+      {
+        "kw": "doubaoworkvm",
+        "platform": "豆包",
+        "why": "豆包「代你干活」的虚拟机浏览器（UA 尾巴 DoubaoWorkVM），是 AI 替用户来访，不是真人从豆包点进来；必须排在 App 规则 doubao 之前"
+      }
+    ],
+    "aiCrawler": [
+      {
+        "kw": "gptbot",
+        "platform": "ChatGPT"
+      },
+      {
+        "kw": "oai-searchbot",
+        "platform": "ChatGPT"
+      },
+      {
+        "kw": "claudebot",
+        "platform": "Claude"
+      },
+      {
+        "kw": "claude-searchbot",
+        "platform": "Claude"
+      },
+      {
+        "kw": "perplexitybot",
+        "platform": "Perplexity"
+      },
+      {
+        "kw": "kimibot",
+        "platform": "Kimi"
+      },
+      {
+        "kw": "kimi-searchbot",
+        "platform": "Kimi"
+      },
+      {
+        "kw": "hyspider",
+        "platform": "元宝"
+      },
+      {
+        "kw": "bytespider",
+        "platform": "豆包"
+      },
+      {
+        "kw": "amazonbot",
+        "platform": "Amazon"
+      },
+      {
+        "kw": "amzn-searchbot",
+        "platform": "Amazon"
+      },
+      {
+        "kw": "meta-externalagent",
+        "platform": "Meta AI"
+      },
+      {
+        "kw": "mistralai-index",
+        "platform": "Mistral"
+      },
+      {
+        "kw": "duckassistbot",
+        "platform": "DuckDuckGo"
+      },
+      {
+        "kw": "ai2bot",
+        "platform": "Ai2"
+      },
+      {
+        "kw": "ccbot",
+        "platform": "Common Crawl"
+      }
+    ],
+    "keywords": [
+      "spider",
+      "bot",
+      "crawl",
+      "slurp",
+      "mediapartners",
+      "headlesschrome",
+      "facebookexternalhit"
+    ],
+    "keywordsWhy": "UA 里带这些关键词的按爬虫排；headlesschrome（无头浏览器）、facebookexternalhit（链接预览）在实测网站的打点里大量出现，普通爬虫名单常漏"
+  },
+  "notEvidence": {
+    "use_xbridge3 / sec_link_scene=im": "字节系通用容器参数，抖音（UA 含 aweme）也带，不能判为豆包",
+    "ntp.msn.cn": "Edge 新标签页，不是纳米AI",
+    "iflytek_mmp": "讯飞 SDK 标识，无法确认是不是星火 App",
+    "baiduboxapp / quark（UA）": "百度 App、夸克里 AI 回答和普通搜索分不开",
+    "geo.aidso.com": "第三方 GEO 工具，不是搜索也不是 AI 助手（子串匹配会误判成 so.com）",
+    "kimi（不带斜杠）": "撞手机型号 kimi M2Pro",
+    "deepseek / 智谱 / 秘塔 / Kimi 网页版": "多数时候不带来源页，认不出的落到直接访问——对外只能说「已识别的 AI 来访」"
+  }
+}

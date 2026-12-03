@@ -1,0 +1,5 @@
+{"date":"2026-11-03 09:00:00","ua":"Mozilla/5.0 (Linux; Android 12; wv) Chrome/114 Mobile Safari/537.36;AppName/doubao aid/482431","referer":"","url":"https://www.example.com/","did":"d1"}
+{"date":"2026-11-03 09:05:00","ua":"Mozilla/5.0 (Linux; Android 12; wv) Chrome/114 Mobile Safari/537.36;AppName/doubao aid/482431","referer":"https://www.example.com/","url":"https://www.example.com/apply","did":"d1"}
+{"date":"2026-11-03 10:00:00","ua":"Mozilla/5.0 (Windows NT 10.0) Chrome/150 Safari/537.36","referer":"https://www.baidu.com/link","url":"https://www.example.com/","did":"d2"}
+{"date":"2026-11-03 10:00:00","ua":"Mozilla/5.0 (Windows NT 10.0) Chrome/150 Safari/537.36","referer":"https://chatgpt.com/","url":"https://other-site.com/","did":"d9"}
+{"date":"2026-11-04 08:00:00","ua":"Mozilla/5.0 (Windows NT 10.0) Chrome/150 Safari/537.36","referer":"","url":"https://example.com/","did":"nan"}

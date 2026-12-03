@@ -1,0 +1,372 @@
+[
+ {
+  "name": "AI 现场抓取：ChatGPT-User（GEOInflow 目录·OpenAI 官方 UA）",
+  "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; ChatGPT-User/1.0; +https://openai.com/bot",
+  "referer": "",
+  "url": "/",
+  "expect": {
+   "channel": "AI现场抓取",
+   "platform": "ChatGPT"
+  }
+ },
+ {
+  "name": "AI 现场抓取：Claude-User",
+  "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Claude-User/1.0; +Claude-User@anthropic.com)",
+  "referer": "",
+  "url": "/",
+  "expect": {
+   "channel": "AI现场抓取",
+   "platform": "Claude"
+  }
+ },
+ {
+  "name": "AI 现场抓取：Perplexity-User",
+  "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Perplexity-User/1.0; +https://perplexity.ai/perplexity-user)",
+  "referer": "",
+  "url": "/",
+  "expect": {
+   "channel": "AI现场抓取",
+   "platform": "Perplexity"
+  }
+ },
+ {
+  "name": "AI 现场抓取：Kimi-User 不能被 App 规则 kimi/ 抢走",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120 Safari/537.36 Kimi-User/1.0",
+  "referer": "",
+  "url": "/",
+  "expect": {
+   "channel": "AI现场抓取",
+   "platform": "Kimi"
+  }
+ },
+ {
+  "name": "AI 爬虫：GPTBot",
+  "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; GPTBot/1.2; +https://openai.com/gptbot",
+  "referer": "",
+  "url": "/",
+  "expect": {
+   "channel": "AI爬虫",
+   "platform": "ChatGPT"
+  }
+ },
+ {
+  "name": "AI 爬虫：Bytespider 带豆包关键词也先判爬虫",
+  "ua": "Mozilla/5.0 (Linux; Android 5.0) AppleWebKit/537.36 (KHTML, like Gecko) Mobile Safari/537.36 (compatible; Bytespider; spider-feedback@bytedance.com)",
+  "referer": "https://www.doubao.com/",
+  "url": "/",
+  "expect": {
+   "channel": "AI爬虫",
+   "platform": "豆包"
+  }
+ },
+ {
+  "name": "其他爬虫：Baiduspider",
+  "ua": "Mozilla/5.0 (compatible; Baiduspider/2.0; +http://www.baidu.com/search/spider.html)",
+  "referer": "",
+  "url": "/",
+  "expect": {
+   "channel": "其他爬虫",
+   "platform": null
+  }
+ },
+ {
+  "name": "站内跳转",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/150.0.0.0 Safari/537.36",
+  "referer": "https://www.example.com/blog/",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "站内",
+   "platform": null
+  }
+ },
+ {
+  "name": "站内跳转但在豆包 App 里：按 UA 算豆包",
+  "ua": "Mozilla/5.0 (Linux; Android 12; wv) AppleWebKit/537.36 Chrome/114 Mobile Safari/537.36;AppTheme/light;doubao;AppName/doubao aid/482431",
+  "referer": "https://www.example.com/blog/",
+  "url": "https://www.example.com/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "豆包"
+  }
+ },
+ {
+  "name": "豆包鸿蒙版 nova_ai",
+  "ua": "Mozilla/5.0 (Phone; OpenHarmony 5.0) AppleWebKit/537.36 Chrome/114 Safari/537.36 ArkWeb/4.1 AppName/nova_ai",
+  "referer": "",
+  "url": "/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "豆包"
+  }
+ },
+ {
+  "name": "GA4 导出：来源是裸域名 chatgpt.com",
+  "ua": "",
+  "referer": "chatgpt.com",
+  "utmSource": "chatgpt.com",
+  "utmMedium": "referral",
+  "url": "",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "ChatGPT"
+  }
+ },
+ {
+  "name": "GA4 导出：(direct)",
+  "ua": "",
+  "referer": "(direct)",
+  "utmSource": "(direct)",
+  "utmMedium": "(none)",
+  "url": "",
+  "expect": {
+   "channel": "直接访问",
+   "platform": null
+  }
+ },
+ {
+  "name": "GA4 导出：google / organic",
+  "ua": "",
+  "referer": "google",
+  "utmSource": "google",
+  "utmMedium": "organic",
+  "url": "",
+  "expect": {
+   "channel": "搜索",
+   "platform": "Google"
+  }
+ },
+ {
+  "name": "GA4 导出：perplexity.ai / referral",
+  "ua": "",
+  "referer": "perplexity.ai",
+  "utmSource": "perplexity.ai",
+  "utmMedium": "referral",
+  "url": "",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "Perplexity"
+  }
+ },
+ {
+  "name": "用户自己打的 utm_source=doubao",
+  "ua": "Mozilla/5.0 (Windows NT 10.0) Chrome/150 Safari/537.36",
+  "referer": "",
+  "url": "https://www.example.com/?utm_source=doubao&utm_medium=ai",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "豆包"
+  }
+ },
+ {
+  "name": "utm_medium=email 时 utm_source=chatgpt 不算 AI",
+  "ua": "Mozilla/5.0 (Windows NT 10.0) Chrome/150 Safari/537.36",
+  "referer": "",
+  "url": "https://www.example.com/?utm_source=chatgpt&utm_medium=email",
+  "expect": {
+   "channel": "其他引荐",
+   "platform": "utm:chatgpt"
+  }
+ },
+ {
+  "name": "AI 来源页优先于搜索 utm",
+  "ua": "Mozilla/5.0 (Windows NT 10.0) Chrome/150 Safari/537.36",
+  "referer": "https://www.doubao.com/chat/",
+  "url": "https://www.example.com/?utm_source=baidu",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "豆包"
+  }
+ },
+ {
+  "name": "GEOInflow 名单补进来的：chat.qwen.ai",
+  "ua": "Mozilla/5.0 (Macintosh) Chrome/150 Safari/537.36",
+  "referer": "https://chat.qwen.ai/",
+  "url": "/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "千问"
+  }
+ },
+ {
+  "name": "GEOInflow 名单补进来的：ima.qq.com",
+  "ua": "Mozilla/5.0 (Macintosh) Chrome/150 Safari/537.36",
+  "referer": "https://ima.qq.com/",
+  "url": "/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "ima"
+  }
+ },
+ {
+  "name": "子域：wenxin.baidu.com 是 AI，不是百度搜索",
+  "ua": "Mozilla/5.0 (Windows NT 10.0) Chrome/150 Safari/537.36",
+  "referer": "https://wenxin.baidu.com/",
+  "url": "/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "文心"
+  }
+ },
+ {
+  "name": "完整域名匹配：notdoubao.com 不是豆包",
+  "ua": "Mozilla/5.0 (Windows NT 10.0) Chrome/150 Safari/537.36",
+  "referer": "https://notdoubao.com/",
+  "url": "/",
+  "expect": {
+   "channel": "其他引荐",
+   "platform": "notdoubao.com"
+  }
+ },
+ {
+  "name": "必应 /chat 是 Copilot",
+  "ua": "Mozilla/5.0 (Windows NT 10.0) Chrome/150 Safari/537.36 Edg/150",
+  "referer": "https://www.bing.com/chat?q=x",
+  "url": "/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "Copilot"
+  }
+ },
+ {
+  "name": "必应主域还是搜索",
+  "ua": "Mozilla/5.0 (Windows NT 10.0) Chrome/150 Safari/537.36 Edg/150",
+  "referer": "https://cn.bing.com/",
+  "url": "/",
+  "expect": {
+   "channel": "搜索",
+   "platform": "必应"
+  }
+ },
+ {
+  "name": "you.com",
+  "ua": "Mozilla/5.0 (Macintosh) Chrome/150 Safari/537.36",
+  "referer": "https://you.com/search?q=x",
+  "url": "/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "You.com"
+  }
+ },
+ {
+  "name": "豆包代办虚拟机 DoubaoWorkVM 不算真人豆包来访（实测）",
+  "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 DoubaoWorkVM",
+  "referer": "",
+  "url": "/geo-saas/login",
+  "expect": {
+   "channel": "AI现场抓取",
+   "platform": "豆包"
+  }
+ },
+ {
+  "name": "Meta AI 爬虫 meta-externalagent（实测）",
+  "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-externalagent/1.1 (+https://developers.facebook.com/docs/sharing/webmasters/crawler))",
+  "referer": "",
+  "url": "/",
+  "expect": {
+   "channel": "AI爬虫",
+   "platform": "Meta AI"
+  }
+ },
+ {
+  "name": "Exa 用户触发抓取 ExaUser（实测）",
+  "ua": "Mozilla/5.0 (compatible; ExaUser/1.0; +https://exauser.crawler.exa.ai)",
+  "referer": "",
+  "url": "/",
+  "expect": {
+   "channel": "AI现场抓取",
+   "platform": "Exa"
+  }
+ },
+ {
+  "name": "无头浏览器 HeadlessChrome 算爬虫（实测）",
+  "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36",
+  "referer": "",
+  "url": "/",
+  "expect": {
+   "channel": "其他爬虫",
+   "platform": null
+  }
+ },
+ {
+  "name": "Meta AI：回答里的链接经 l.meta.ai 跳转（实测）",
+  "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_6_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.6 Mobile/15E148 Safari/604.1",
+  "referer": "https://l.meta.ai/",
+  "url": "/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "Meta AI"
+  }
+ },
+ {
+  "name": "搜索：Yahoo! JAPAN（实测）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36",
+  "referer": "https://search.yahoo.co.jp/",
+  "url": "/",
+  "expect": {
+   "channel": "搜索",
+   "platform": "Yahoo"
+  }
+ },
+ {
+  "name": "搜索：Brave（实测）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36",
+  "referer": "https://search.brave.com/",
+  "url": "/",
+  "expect": {
+   "channel": "搜索",
+   "platform": "Brave"
+  }
+ },
+ {
+  "name": "搜索：Naver（实测）",
+  "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_6_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.6 Mobile/15E148 Safari/604.1",
+  "referer": "https://search.naver.com/",
+  "url": "/",
+  "expect": {
+   "channel": "搜索",
+   "platform": "Naver"
+  }
+ },
+ {
+  "name": "打点自带爬虫标记（webdriver，UA 是普通 Chrome）优先于 AI 来源",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36",
+  "referer": "https://chatgpt.com/",
+  "url": "/",
+  "bot": true,
+  "expect": {
+   "channel": "其他爬虫",
+   "platform": null
+  }
+ },
+ {
+  "name": "爬虫标记为 false 不影响",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36",
+  "referer": "https://chatgpt.com/",
+  "url": "/",
+  "bot": "false",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "ChatGPT"
+  }
+ },
+ {
+  "name": "带 Gemini 来源页的无头浏览器算爬虫（实测 3 个）",
+  "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+  "referer": "https://gemini.google.com/",
+  "url": "/",
+  "expect": {
+   "channel": "其他爬虫",
+   "platform": null
+  }
+ },
+ {
+  "name": "AI 工具导航站的 utm 不是 AI 来访（ai-bot.cn）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36",
+  "referer": "",
+  "url": "/?utm_source=ai-bot.cn",
+  "expect": {
+   "channel": "其他引荐",
+   "platform": "utm:ai-bot.cn"
+  }
+ }
+]
