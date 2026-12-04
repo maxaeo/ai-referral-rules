@@ -260,11 +260,14 @@ if (opt.leads) {
       if (!day || (opt.from && day < opt.from) || (opt.to && day > opt.to)) continue;
       const L = (leads[month] ||= { n: 0, matched: 0, byChannel: {}, byPlatform: {} });
       L.n++;
-      const vs = (visitsByDevDay.get(r.device + '|' + day) || []).sort((a, b) => (a.time < b.time ? -1 : 1));
+      // 线索带时刻：只看这一刻之前的访问，取最后一次有外部来源的（直接访问、站内跳转不抢功劳）；
+      // 线索只有日期：看当天全部访问，取第一次有外部来源的
+      const all = (visitsByDevDay.get(r.device + '|' + day) || []).sort((a, b) => (a.time < b.time ? -1 : 1));
+      const vs = r.time.length > 10 ? all.filter(v => v.time <= r.time) : all;
       if (!vs.length) { bump(L.byChannel, '未找到落地访问'); continue; }
       L.matched++;
-      const before = r.time.length > 10 ? vs.filter(v => v.time <= r.time) : [];
-      const v = before.at(-1) || vs.find(x => ![CH.SELF, CH.DIRECT].includes(x.channel)) || vs[0];
+      const ext = vs.filter(x => ![CH.SELF, CH.DIRECT].includes(x.channel));
+      const v = (r.time.length > 10 ? ext.at(-1) : ext[0]) || vs.at(-1);
       bump(L.byChannel, v.channel);
       if (v.channel === CH.AI) bump(L.byPlatform, v.platform);
     }

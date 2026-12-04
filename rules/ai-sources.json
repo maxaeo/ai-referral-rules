@@ -342,7 +342,9 @@
     "display",
     "affiliate",
     "push",
-    "banner"
+    "banner",
+    "plugin_directory",
+    "app_directory"
   ],
   "bots": {
     "aiUserFetch": [
@@ -487,5 +489,6 @@
     "geo.aidso.com": "第三方 GEO 工具，不是搜索也不是 AI 助手（子串匹配会误判成 so.com）",
     "kimi（不带斜杠）": "撞手机型号 kimi M2Pro",
     "deepseek / 智谱 / 秘塔 / Kimi 网页版": "多数时候不带来源页，认不出的落到直接访问——对外只能说「已识别的 AI 来访」"
-  }
+  },
+  "nonSearchMediaWhy": "utm_medium 是这些的，说明是邮件、社媒、广告或站点自己在 AI 应用商店（ChatGPT 插件 / 应用目录）的上架链接带来的，不是 AI 回答里引用带来的，就算 utm_source 是 chatgpt.com 也不算 AI 来访"
 }

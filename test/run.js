@@ -70,5 +70,10 @@ ok(r.rowsInScope === 4, '按站点过滤掉别的站');
 ok(r.months['2026-11'].leads.n === 3 && m.leads.matched === 2 && m.leads.byPlatform['豆包'] === 1 && m.leads.byChannel['搜索'] === 1, '线索关联');
 ok(m.pv['直接访问'] === 1 && !m.uv['直接访问'], '设备号为 nan 的访问算 PV 不算 UV');
 
+// 线索取法：线索时刻之前、最后一次有外部来源的访问；直接访问不抢功劳；线索之后的访问不算；只有日期的取当天第一次外部来源
+r = report('--in', F('visits-leads.jsonl'), '--self', 'example.com', '--leads', F('leads-timing.csv'));
+const lt = r.months['2026-11'].leads;
+ok(lt.n === 4 && lt.matched === 3 && lt.byChannel['搜索'] === 1 && lt.byChannel['直接访问'] === 1 && lt.byChannel['未找到落地访问'] === 1 && lt.byPlatform['豆包'] === 1 && !lt.byPlatform.ChatGPT, '线索取法：直接访问不抢功劳、线索之后的访问不算');
+
 console.log(`通过 ${pass}，失败 ${fail}`);
 process.exit(fail ? 1 : 0);

@@ -45,7 +45,7 @@ node bin/ai-referral-report.js --in 访问日志.csv --self example.com --host e
 node bin/ai-referral-report.js --in ga4.csv --preset ga4 --out out/
 node bin/ai-referral-report.js --preset baidu --in 全部来源_20261101-20261130.csv --in 入口页面_20261101-20261130.csv --self example.com --out out/
 node bin/ai-referral-report.js --in example.com_2026_11_08_000000_010000.gz --in example.com_2026_11_08_010000_020000.gz --self example.com --out out/
-# 关联线索：同一设备、同一天，取线索时间前最后一次访问的来源
+# 关联线索：同一设备、同一天，取线索时刻之前最后一次有外部来源的访问（直接访问不抢功劳，线索之后的访问不算）
 node bin/ai-referral-report.js --in 访问.jsonl --leads 线索.csv --leads-map device=did,time=提交时间 --out out/
 ```
 
