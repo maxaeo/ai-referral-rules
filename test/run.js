@@ -36,10 +36,12 @@ ok(r.rowsInScope === 7, `nginx 过滤静态、POST 和 _rsc 预取，实际 ${r.
 ok(r.months['2026-11'].ipCheck['ChatGPT·现场抓取'].已核验 === 1 && r.months['2026-11'].ipCheck['ChatGPT·现场抓取'].冒充 === 1, '官方 IP 段核验 已核验 / 冒充');
 ok(r.months['2026-12'].aiBotsByPurpose['训练'] === 1 && r.months['2026-12'].aiBotsByPurpose['未说明'] === 1 && r.months['2026-12'].bots['豆包'] === 1, 'AI 爬虫按用途');
 
-// CDN 离线日志（.gz）：阿里云（方括号时间、"方法 完整URL"）和腾讯云（16 列空格分隔，UA 含空格）；格式按两家官方文档字段顺序构造
+// CDN 离线日志（.gz）：阿里云（方括号时间、"方法 完整URL"）和腾讯云（空格分隔，UA 含空格）；格式按两家官方文档字段顺序构造
+// 腾讯云另按官方示例图（2026-12-07 核）：无来源页写 NULL、UA 和 Range 带引号、旧日志 15 列没有端口、域名可能为空
 r = report('--in', F('aliyun-cdn_2026_11_08_000000_010000.gz'), '--in', F('tencent-cdn_2026110910-www.example.com-mainland.gz'), '--self', 'example.com');
-ok(r.rowsInScope === 4, `CDN 日志去掉静态资源和 POST，实际 ${r.rowsInScope}`);
-ok(r.months['2026-11'].aiByPlatform['豆包'] === 1 && r.months['2026-11'].aiByPlatform['千问'] === 1 && r.months['2026-11'].aiByPlatform.ChatGPT === 1 && r.months['2026-11'].aiByPlatform['元宝'] === 1, 'CDN 日志 AI 平台（来源页 / App UA / utm）');
+ok(r.rowsInScope === 7, `CDN 日志去掉静态资源、POST 和 HEAD，实际 ${r.rowsInScope}`);
+ok(r.months['2026-11'].aiByPlatform['豆包'] === 1 && r.months['2026-11'].aiByPlatform['千问'] === 1 && r.months['2026-11'].aiByPlatform.ChatGPT === 2 && r.months['2026-11'].aiByPlatform['元宝'] === 1, 'CDN 日志 AI 平台（来源页 / App UA / utm）');
+ok(!r.months['2026-11'].pv['其他引荐'], '腾讯云 Referer 写 NULL 算直接访问，不算其他引荐');
 ok(r.months['2026-11'].aiTopPages['/blog/a'] === 1 && r.months['2026-11'].aiTopPages['/pricing'] === 1, 'CDN 日志落地页去掉域名和参数');
 
 // GA4 导出（汇总行，按会话数累加，没有 UV）

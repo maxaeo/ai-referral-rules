@@ -82,12 +82,17 @@ const NGINX = /^(\S+) \S+ \S+ \[([^\]]+)\] "(\S+) (\S+)[^"]*" (\d{3}) \S+ "([^"]
 // 阿里云 CDN 离线日志（help.aliyun.com/zh/cdn/user-guide/offline-logs-quick-start）：
 // [访问时间] 客户端IP 代理IP 响应时间 "Referer" "方法 完整URL" 状态码 请求字节 响应字节 HIT/MISS "UA" "文件类型" 访问IP
 const ALIYUN = /^\[([^\]]+)\]\s+(\S+)\s+\S+\s+\S+\s+"([^"]*)"\s+"(\S+)\s+(\S+)"\s+(\d{3})\s+\S+\s+\S+\s+\S+\s+"([^"]*)"/;
-// 腾讯云 CDN 访问日志（cloud.tencent.com/document/product/228/6316，16 个字段，空格分隔；UA 可能含空格，按头 10 个、尾 5 个定位）：
-// 时间(YYYYMMDDhhmmss) IP 域名 路径含参数 字节 省份 运营商 状态码 Referer 响应时间 UA Range 方法 协议 HIT/MISS 端口
+// 腾讯云 CDN 访问日志（cloud.tencent.com/document/product/228/6316，空格分隔）：
+// 时间(YYYYMMDDhhmmss) IP 域名 路径含参数 字节 省份 运营商 状态码 Referer 响应时间 "UA" "Range" 方法 协议 HIT/MISS [端口]
+// 照官方示例：没有来源页写 NULL；UA、Range 带引号（UA 里有空格）；旧日志没有末尾端口（15 列）；域名可能为空（两个空格连着）
+const TENCENT_HEAD = /^(\d{14}) (\S+) (\S*) (\S+) \d+ -?\d+ -?\d+ (\d{3}) (\S+) \d+ (.+)$/;
+const TENCENT_TAIL = /^(.*) ("[^"]*"|\S+) ([A-Z]+) (HTTP\/[\d.]+|-) (\S+)(?: \d+)?$/;
 function parseTencent(line) {
-  const t = line.trim().split(/\s+/); if (t.length < 16 || !/^\d{14}$/.test(t[0]) || !/^\d{3}$/.test(t[7])) return null;
+  const h = line.trim().match(TENCENT_HEAD); if (!h) return null;
+  const t = h[7].match(TENCENT_TAIL); if (!t) return null;
   const unq = v => v.replace(/^"|"$/g, '');
-  return { ip: t[1], time: `${t[0].slice(0, 4)}-${t[0].slice(4, 6)}-${t[0].slice(6, 8)}`, path: t[3], status: t[7], referer: unq(t[8]), ua: unq(t.slice(10, t.length - 5).join(' ')), method: t[t.length - 4] };
+  const ref = unq(h[6]);
+  return { ip: h[2], time: `${h[1].slice(0, 4)}-${h[1].slice(4, 6)}-${h[1].slice(6, 8)}`, path: h[4], status: h[5], referer: /^(-|NULL|\(null\))$/i.test(ref) ? '' : ref, ua: unq(t[1]), method: t[3] };
 }
 const dayOf = t => { const d = t.match(/(\d{1,2})\/(\w{3})\/(\d{4})/); return d ? `${d[3]}-${MON[d[2]]}-${d[1].padStart(2, '0')}` : ''; };
 const STATIC = /\.(js|css|png|jpe?g|gif|svg|ico|webp|woff2?|ttf|map|json|xml|txt|mp4|mp3)(\?|$)/i;
