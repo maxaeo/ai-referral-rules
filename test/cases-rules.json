@@ -368,5 +368,25 @@
    "channel": "其他引荐",
    "platform": "utm:ai-bot.cn"
   }
+ },
+ {
+  "name": "AI来访：Duck.ai（duck.ai 来源页）",
+  "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+  "referer": "https://duck.ai/",
+  "url": "/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "Duck.ai"
+  }
+ },
+ {
+  "name": "搜索：duckduckgo.com 仍算搜索，不算 Duck.ai",
+  "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+  "referer": "https://duckduckgo.com/",
+  "url": "/",
+  "expect": {
+   "channel": "搜索",
+   "platform": "DuckDuckGo"
+  }
  }
 ]

@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-04",
+  "version": "2026-12-09",
   "notes": [
     "唯一事实来源：改识别规则只改这个文件，scripts/ 和测试都读它。",
     "判断顺序：爬虫（UA）→ App 内打开（UA）→ AI 来源页域名 → 网址里的 AI 来源参数 → 搜索引擎来源页 → 网址里的搜索来源参数 → 站内跳转 → 其他引荐 → 直接访问。",
@@ -179,6 +179,11 @@
     {
       "domain": "perplexity.ai",
       "platform": "Perplexity"
+    },
+    {
+      "domain": "duck.ai",
+      "platform": "Duck.ai",
+      "why": "DuckDuckGo 的 AI 对话，独立域名 duck.ai 实测会传来源；duckduckgo.com 仍算搜索"
     },
     {
       "domain": "gemini.google.com",
