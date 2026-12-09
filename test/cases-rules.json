@@ -388,5 +388,25 @@
    "channel": "搜索",
    "platform": "DuckDuckGo"
   }
+ },
+ {
+  "name": "AI来访：Grok（grok.com 来源页）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+  "referer": "https://grok.com/",
+  "url": "/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "Grok"
+  }
+ },
+ {
+  "name": "AI来访：Grok（utm_source=grok）",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+  "referer": "",
+  "url": "/?utm_source=grok",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "Grok"
+  }
  }
 ]

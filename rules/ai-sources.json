@@ -186,6 +186,11 @@
       "why": "DuckDuckGo 的 AI 对话，独立域名 duck.ai 实测会传来源；duckduckgo.com 仍算搜索"
     },
     {
+      "domain": "grok.com",
+      "platform": "Grok",
+      "why": "xAI 的 Grok 网页版；X 里的 Grok（x.com/i/grok）来源页是 x.com，认不出"
+    },
+    {
       "domain": "gemini.google.com",
       "platform": "Gemini"
     },
@@ -239,7 +244,8 @@
     "coze": "扣子",
     "trae": "Trae",
     "manus": "Manus",
-    "cue": "Cue"
+    "cue": "Cue",
+    "grok": "Grok"
   },
   "search": [
     {
