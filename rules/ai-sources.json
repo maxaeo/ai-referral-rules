@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-09",
+  "version": "2026-12-09b",
   "notes": [
     "唯一事实来源：改识别规则只改这个文件，scripts/ 和测试都读它。",
     "判断顺序：爬虫（UA）→ App 内打开（UA）→ AI 来源页域名 → 网址里的 AI 来源参数 → 搜索引擎来源页 → 网址里的搜索来源参数 → 站内跳转 → 其他引荐 → 直接访问。",
@@ -55,6 +55,18 @@
       "platform": "Claude",
       "end": "客户端",
       "why": "Claude 桌面端"
+    },
+    {
+      "kw": "dsh-desktop",
+      "platform": "DeepSeek",
+      "end": "客户端",
+      "why": "DeepSeek 桌面 App 内打开，网站打点里实测每周有少量真人"
+    },
+    {
+      "kw": "geminiios",
+      "platform": "Gemini",
+      "end": "App",
+      "why": "Gemini iOS App 内打开（UA 写作 GeminiiOS）"
     }
   ],
   "referer": [
@@ -391,6 +403,11 @@
       {
         "kw": "amzn-user",
         "platform": "Amazon"
+      },
+      {
+        "kw": "deepseek-harness",
+        "platform": "DeepSeek",
+        "why": "DeepSeek 回答时实时读取网页；会和 HeadlessChrome 同时出现，排在爬虫关键词前，记 AI 现场抓取、不算真人访客"
       },
       {
         "kw": "doubaoworkvm",

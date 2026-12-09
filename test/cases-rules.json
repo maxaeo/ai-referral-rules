@@ -408,5 +408,35 @@
    "channel": "AI来访",
    "platform": "Grok"
   }
+ },
+ {
+  "name": "AI来访：DeepSeek 桌面 App（UA 带 dsh-desktop）",
+  "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 dsh-desktop/1.2.0",
+  "referer": "",
+  "url": "/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "DeepSeek"
+  }
+ },
+ {
+  "name": "AI来访：Gemini iOS App（UA 带 GeminiiOS）",
+  "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 GeminiiOS/1.2025.4602",
+  "referer": "",
+  "url": "/",
+  "expect": {
+   "channel": "AI来访",
+   "platform": "Gemini"
+  }
+ },
+ {
+  "name": "AI 现场抓取：deepseek-harness 带 HeadlessChrome 也不算爬虫",
+  "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/131.0.0.0 Safari/537.36 deepseek-harness",
+  "referer": "",
+  "url": "/",
+  "expect": {
+   "channel": "AI现场抓取",
+   "platform": "DeepSeek"
+  }
  }
 ]
